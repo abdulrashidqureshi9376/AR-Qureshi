@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+	<style>
+			*{
+	font-family: 'Poppins', sans-serif;
+	color:white;
+}
+body{
+	background-color:black;
+}
+.image{
+	margin-left:28%;
+}
+.box{
+	display:flex;
+	border:2px solid white;
+	padding:10px;
+	width:99%;
+	height:210px;
+	justify-content: space-between;
+	float:left;
+}
+.box1,.box2,.box3,.box4,.box5,.box6,.box7{
+	border:2px solid white;
+	width:12%;
+	height:99%;
+	display: flex;
+    align-items: center;
+    justify-content: center;
+	position: relative;
+	animation-name: ar;
+	animation-duration: 5s;
+	animation-iteration-count: 6;
+}
+.p1,.p2,.p3,.p4,.p5,.p6,.p7{
+  position: absolute;
+  font-size: 60px;
+  margin:0;
+}
+.box1:hover,.box2:hover,.box3:hover,.box4:hover,.box5:hover,.box6:hover,.box7:hover{
+	background-color: #267875;
+    color: white;
+}
+@keyframes ar {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+}
+.box1 {background-color: #f0cd75; animation-delay: 0.1s; }
+.box2 {background-color: #e67e22; animation-delay: 0.2s; }
+.box3 {background-color: #70cfc2; animation-delay: 0.3s; }
+.box4 {background-color: #2ecc71; animation-delay: 0.4s; }
+.box5 {background-color: #3498db; animation-delay: 0.5s; }
+.box6 {background-color: #9b59b6; animation-delay: 0.6s; }
+.box7 {background-color: #7099cf; animation-delay: 0.7s; }
+	</style>
+    </head>
+    <body>
+        <div class="box">
+            <div class="box1"><p class="p1">A</p></div>
+            <div class="box2"><p class="p2">B</p></div>
+            <div class="box3"><p class="p3">D</p></div>
+            <div class="box4"><p class="p4">U</p></div>
+            <div class="box5"><p class="p5">L</p></div>
+            <div class="box6"><p class="p6">L</p></div>
+            <div class="box7"><p class="p7">L</p></div>
+        </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+		<div>
+		<img src="ar1.jpeg" width="205" height="250">
+		<img src="ar2.jpeg" width="210" height="255" class="image">
+		<img src="ar3.jpeg" width="205" height="250" align="right">
+		</div><br>
+		<div class="box">
+            <div class="box1"><p class="p1">R</p></div>
+            <div class="box2"><p class="p2">A</p></div>
+            <div class="box3"><p class="p3">S</p></div>
+            <div class="box4"><p class="p4">H</p></div>
+            <div class="box5"><p class="p5">E</p></div>
+            <div class="box6"><p class="p6">E</p></div>
+            <div class="box7"><p class="p7">D</p></div>
+        </div>
+    </body>
+</html>
